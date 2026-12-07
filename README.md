@@ -77,4 +77,20 @@ python src/pipeline_2_3.py --month 2025-01
 
 Подробное обоснование очистки, пространственного соединения, аннотирования текста, структуры хранения и результаты контрольного запуска приведены в [`reports/preprocessing_merging_2_3.md`](reports/preprocessing_merging_2_3.md).
 
+## Пункт 2.4: машинное обучение
+
+- [`notebooks/03_ml_demand_analysis_2_4.ipynb`](notebooks/03_ml_demand_analysis_2_4.ipynb) проверяет прогнозную гипотезу о спросе следующего часа в Taxi Zone. Сравниваются наивная база, Ridge regression и Random Forest с временным разделением данных.
+- Воспроизводимая логика: [`src/analysis_2_4.py`](src/analysis_2_4.py). Обоснование и результаты: [`reports/ml_analysis_2_4.md`](reports/ml_analysis_2_4.md).
+
+## Пункт 2.5: сравнительная оценка времени
+
+- [`notebooks/04_performance_benchmark_2_5.ipynb`](notebooks/04_performance_benchmark_2_5.ipynb) измеряет загрузку, подготовку, слияние и анализ; сравнивает Parquet с CSV и два способа соединения pandas.
+- Воспроизводимая логика: [`src/benchmark_2_5.py`](src/benchmark_2_5.py). Обоснование и результаты: [`reports/performance_benchmark_2_5.md`](reports/performance_benchmark_2_5.md).
+
+## Пункт 2.6: интерактивный дашборд
+
+- [`dashboard/app.py`](dashboard/app.py) — локальный Streamlit-дашборд с фильтрами и семью связанными аналитическими разрезами.
+- Описание визуализаций, гипотезы и ограничений: [`reports/dashboard_2_6.md`](reports/dashboard_2_6.md).
+- Для запуска: `streamlit run dashboard/app.py`.
+
 Исходные наборы данных не добавляются в GitHub из-за размера и условий воспроизводимости. В репозитории хранятся ноутбуки, код, документация и история изменений.
